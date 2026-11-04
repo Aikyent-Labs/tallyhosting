@@ -7,6 +7,7 @@ import { TrustedBySection } from '../components/TrustedBySection'
 import { AdvancedSecuritySection } from '../components/AdvancedSecuritySection'
 import { PricingSection } from '../components/PricingSection'
 import { CTABanner } from '../components/CTABanner'
+import { InstagramFeedSection } from '../components/InstagramFeedSection'
 import { FAQSection } from '../components/FAQSection'
 import { ContactSection } from '../components/ContactSection'
 import { Seo } from '../components/Seo'
@@ -36,6 +37,7 @@ export function HomePage() {
       <HowItWorksSection />
       <PricingSection />
       <CTABanner />
+      <InstagramFeedSection />
       <FAQSection />
       <ContactSection />
     </main>
