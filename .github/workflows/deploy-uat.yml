@@ -46,6 +46,10 @@ jobs:
       # 5. Build UAT
       - name: Build for UAT
         run: npm run build:uat
+        env:
+          # Instagram feed is fetched at build time (vite.config.ts → instagram-feed plugin)
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
 
       # 6. Setup SSH key
       - name: Setup SSH key

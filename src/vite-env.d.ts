@@ -14,3 +14,20 @@ interface ImportMetaEnv {
 interface ImportMeta {
   readonly env: ImportMetaEnv
 }
+
+/** Instagram posts fetched at build time by the `instagram-feed` Vite plugin (vite.config.ts). */
+declare module 'virtual:instagram-feed' {
+  export interface InstagramPost {
+    id: string
+    caption: string
+    /** IMAGE | VIDEO | CAROUSEL_ALBUM */
+    mediaType: string
+    imageUrl: string
+    permalink: string
+    timestamp: string
+    likeCount: number | null
+    commentsCount: number | null
+  }
+  const posts: InstagramPost[]
+  export default posts
+}
