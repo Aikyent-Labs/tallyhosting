@@ -451,6 +451,7 @@ export const footerData = {
       href: 'https://www.linkedin.com/company/tallyhosting',
       icon: 'linkedin',
     },
+    { name: 'Pinterest', href: 'https://in.pinterest.com/tallyhosting/', icon: 'pinterest' },
   ],
   columns: [
     {
