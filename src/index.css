@@ -274,6 +274,11 @@ body {
   font-size: 14px;
 }
 
+/* Contact Us page — taller phone field */
+.contact-phone-input.react-international-phone-input-container {
+  --react-international-phone-height: 46px;
+}
+
 /* Diwali claim page — matches its 44px inputs */
 .campaign-phone-input.react-international-phone-input-container {
   --react-international-phone-height: 44px;

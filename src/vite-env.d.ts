@@ -9,6 +9,8 @@ interface ImportMetaEnv {
   readonly VITE_CEVIOUS_API_BASE: string
   /** "true" shows the festive Diwali hero instead of the regular one */
   readonly VITE_DIWALI_OFFER?: string
+  /** Cevious backend endpoint that adds Contact Us leads to the "Tallyhosting" sheet tab */
+  readonly VITE_CONTACT_API_URL?: string
 }
 
 interface ImportMeta {

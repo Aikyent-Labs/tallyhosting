@@ -13,7 +13,9 @@ import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage'
 import { DiwaliCampaignPage } from './pages/DiwaliCampaignPage'
 import { DiwaliClaimPage } from './pages/DiwaliClaimPage'
 import { RequestDemoPage } from './pages/RequestDemoPage'
-import { DEMO_PAGE_PATH } from './data/content'
+import { ContactUsPage } from './pages/ContactUsPage'
+import { ThankYouPage } from './pages/ThankYouPage'
+import { CONTACT_PAGE_PATH, DEMO_PAGE_PATH, THANK_YOU_PAGE_PATH } from './data/content'
 import { DIWALI_CAMPAIGN_PATH, DIWALI_CLAIM_PATH } from './data/diwaliCampaign'
 
 function ScrollToTopOnNavigate() {
@@ -39,6 +41,8 @@ function App() {
             <Route path="/blog/:slug" element={<BlogDetailPage />} />
             <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
             <Route path={DEMO_PAGE_PATH} element={<RequestDemoPage />} />
+            <Route path={CONTACT_PAGE_PATH} element={<ContactUsPage />} />
+            <Route path={THANK_YOU_PAGE_PATH} element={<ThankYouPage />} />
             <Route path={DIWALI_CAMPAIGN_PATH} element={<DiwaliCampaignPage />} />
             <Route path={DIWALI_CLAIM_PATH} element={<DiwaliClaimPage />} />
             <Route

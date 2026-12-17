@@ -5,6 +5,7 @@ export const navLinks = [
   { label: 'Solutions', href: '/#solutions' },
   { label: 'Pricing', href: '/#pricing' },
   { label: 'Blogs', href: '/blog' },
+  { label: 'Contact', href: '/contact-us' },
 ]
 
 /** @deprecated Prefer importing from `../config/env` directly */
@@ -414,6 +415,9 @@ export const faqSection = {
   ],
 }
 
+export const CONTACT_PAGE_PATH = '/contact-us'
+export const THANK_YOU_PAGE_PATH = '/thank-you'
+
 export const contactSection = {
   heading: 'Get In Touch',
   description:
@@ -473,7 +477,7 @@ export const footerData = {
         'Careers',
         { label: 'Blog', href: '/blog' },
         { label: 'Privacy Policy', href: '/privacy-policy' },
-        { label: 'Contact', href: '/#contact' },
+        { label: 'Contact', href: '/contact-us' },
       ],
     },
     {
