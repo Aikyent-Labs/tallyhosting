@@ -86,7 +86,31 @@ export async function writeSeoFiles({ outDir, siteUrl, apiBase, mode }) {
   // Only production should be crawled; UAT/dev builds block all bots.
   const robots =
     mode === 'production'
-      ? `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${origin}/sitemap.xml\n`
+      ? [
+          '# General Search Engine Crawlers',
+          'User-agent: *',
+          'Allow: /',
+          '',
+          '# OpenAI - ChatGPT Search',
+          'User-agent: OAI-SearchBot',
+          'Allow: /',
+          '',
+          '# ChatGPT User Browsing',
+          'User-agent: ChatGPT-User',
+          'Allow: /',
+          '',
+          '# Anthropic - Claude Search',
+          'User-agent: Claude-SearchBot',
+          'Allow: /',
+          '',
+          '# Perplexity AI Search',
+          'User-agent: PerplexityBot',
+          'Allow: /',
+          '',
+          '# Sitemap',
+          `Sitemap: ${origin}/sitemap.xml`,
+          '',
+        ].join('\n')
       : 'User-agent: *\nDisallow: /\n'
 
   await mkdir(outDir, { recursive: true })
